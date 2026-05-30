@@ -1,0 +1,185 @@
+C:\Users\developers\Documents\CESDE\BACKEND2\trustgoact_dbdos\Proyecto_TrustGO (2)\Proyecto_TrustGO\NT_SABADOS2_TRUSGO\graficador.py:16: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to `hue` and set `legend=False` for the same effect.
+
+  sns.barplot(x=top_dept.values, y=top_dept.index, palette="viridis")
+C:\Users\developers\Documents\CESDE\BACKEND2\trustgoact_dbdos\Proyecto_TrustGO (2)\Proyecto_TrustGO\NT_SABADOS2_TRUSGO\graficador.py:38: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to `hue` and set `legend=False` for the same effect.
+
+  sns.countplot(data=df_colaboradores, y='cargo', palette="Set2")
+INICIANDO PROCESO COMPLETO PARA LAS 4 TABLAS REQUERIDAS
+
+============================================================
+1. OFICINAS: Simulacion, Limpieza, Consumo y Descripcion
+============================================================
+*** DESCRIPCION DEL DATASET ***
+Numero de filas del dataset: 490
+Numero de columnas del dataset: 7
+Listas de las columnas disponibles: ['id_oficina', 'nombre_oficina', 'direccion', 'departamento', 'ciudad', 'telefono', 'fecha_apertura']
+Tipos de dato de cada atributo: 
+id_oficina        string
+nombre_oficina    string
+direccion         string
+departamento         str
+ciudad               str
+telefono          string
+fecha_apertura       str
+dtype: object
+
+*** ESTADISTICAS ***
+No hay columnas numéricas en el dataset
+
+*** CONTEOS POR COLUMNAS ***
+
+Conteos de 'departamento':
+departamento
+Santander          104
+Cundinamarca       100
+Antioquia          100
+Valle del Cauca    100
+Atlántico           82
+VALLE DEL CAUCA      2
+SANTANDER            1
+CUNDINAMARCA         1
+Name: count, dtype: int64
+
+Conteos de 'ciudad':
+ciudad
+Bogotá          74
+Barranquilla    70
+Cali            65
+Bucaramanga     65
+Medellín        61
+BARRANQUILLA    35
+BUCARAMANGA     31
+MEDELLÍN        31
+CALI            30
+BOGOTÁ          28
+Name: count, dtype: int64
+
+--- Consumo API: oficinas ---
+[OK] Extraídos 18 registros de oficinas.
+
+============================================================
+2. CASA MATRIZ: Simulacion, Limpieza, Consumo y Descripcion
+============================================================
+*** DESCRIPCION DEL DATASET ***
+Numero de filas del dataset: 339
+Numero de columnas del dataset: 4
+Listas de las columnas disponibles: ['codigo_casa_mx', 'nombre', 'tipo', 'fecha_registro']
+Tipos de dato de cada atributo: 
+codigo_casa_mx            string
+nombre                    string
+tipo                      string
+fecha_registro    datetime64[us]
+dtype: object
+
+*** ESTADISTICAS ***
+No hay columnas numéricas en el dataset
+
+*** CONTEOS POR COLUMNAS ***
+
+*** DESCRIPCION DE FECHAS ***
+Columna: fecha_registro
+  Fecha más antigua: 2023-01-01 00:00:00
+  Fecha más reciente: 2024-01-01 00:00:00
+
+--- Consumo API: casamatriz ---
+[OK] Extraídos 15 registros de casamatriz.
+
+============================================================
+3. COLABORADORES: Simulacion, Limpieza, Consumo y Descripcion
+============================================================
+*** DESCRIPCION DEL DATASET ***
+Numero de filas del dataset: 500
+Numero de columnas del dataset: 5
+Listas de las columnas disponibles: ['id_colaborador', 'nombre_colaborador', 'cargo', 'telefono', 'activo']
+Tipos de dato de cada atributo: 
+id_colaborador        str
+nombre_colaborador    str
+cargo                 str
+telefono              str
+activo                str
+dtype: object
+
+*** ESTADISTICAS ***
+No hay columnas numéricas en el dataset
+
+*** CONTEOS POR COLUMNAS ***
+
+Conteos de 'nombre_colaborador':
+nombre_colaborador
+Laura       46
+Ana         43
+Pedro       43
+Luis        40
+Diana       40
+Carlos      38
+Juan        38
+Maria       36
+Sofia       35
+Jorge       32
+ Diana      15
+ Ana        15
+ Carlos     13
+ Sofia      11
+ Laura      11
+ Maria      10
+ Juan       10
+ Luis        9
+ Jorge       8
+ Pedro       7
+Name: count, dtype: int64
+
+Conteos de 'cargo':
+cargo
+Gerente            65
+Desarrollador      64
+Despachador        60
+Diseñador          51
+Soporte Técnico    51
+DESARROLLADOR      41
+GERENTE            35
+DESPACHADOR        33
+DISEÑADOR          28
+SOPORTE TÉCNICO    23
+Name: count, dtype: int64
+
+Conteos de 'activo':
+activo
+false    255
+true     245
+Name: count, dtype: int64
+
+--- Consumo API: colaboradores ---
+[OK] Extraídos 20 registros de colaboradores.
+
+============================================================
+4. SUCURSAL CLIENTE: Simulacion, Limpieza, Consumo y Descripcion
+============================================================
+*** DESCRIPCION DEL DATASET ***
+Numero de filas del dataset: 456
+Numero de columnas del dataset: 5
+Listas de las columnas disponibles: ['id_sucursal', 'nombre_sucursal', 'direccion_sucursal', 'telefono_sucursal', 'activo']
+Tipos de dato de cada atributo: 
+id_sucursal           string
+nombre_sucursal       string
+direccion_sucursal    string
+telefono_sucursal     string
+activo                string
+dtype: object
+
+*** ESTADISTICAS ***
+No hay columnas numéricas en el dataset
+
+*** CONTEOS POR COLUMNAS ***
+
+--- Consumo API: sucursalcliente ---
+[OK] Extraídos 15 registros de sucursalcliente.
+
+============================================================
+GENERANDO GRÁFICAS ESTADÍSTICAS
+============================================================
+[OK] Gráficas generadas exitosamente en C:\Users\developers\Documents\CESDE\BACKEND2\trustgoact_dbdos\TrustgoForntEnd\public\graficas
+PROCESO FINALIZADO CON ÉXITO
